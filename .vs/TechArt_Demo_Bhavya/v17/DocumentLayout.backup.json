@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bhavya Patela\\Documents\\Unity Projects\\TechArt_Demo_Bhavya\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{426DA248-808F-4157-8ABE-AAAD9A30EADE}|Assembly-CSharp.csproj|c:\\users\\bhavya patela\\documents\\unity projects\\techart_demo_bhavya\\assets\\rotateobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{426DA248-808F-4157-8ABE-AAAD9A30EADE}|Assembly-CSharp.csproj|solutionrelative:assets\\rotateobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RotateObject.cs",
+              "DocumentMoniker": "C:\\Users\\Bhavya Patela\\Documents\\Unity Projects\\TechArt_Demo_Bhavya\\Assets\\RotateObject.cs",
+              "RelativeDocumentMoniker": "Assets\\RotateObject.cs",
+              "ToolTip": "C:\\Users\\Bhavya Patela\\Documents\\Unity Projects\\TechArt_Demo_Bhavya\\Assets\\RotateObject.cs",
+              "RelativeToolTip": "Assets\\RotateObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T12:26:38.192Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
